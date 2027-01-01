@@ -22,7 +22,6 @@
       }
     },
     "terminal_failure_counts": {
-      "B1:invalid_output": 4,
       "B2:invalid_output": 5,
       "B5:dependency_failure": 5
     }
