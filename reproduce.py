@@ -75,5 +75,7 @@ def main():
     require((len(hist),agree,round((agree/len(hist)-chance)/(1-chance),3))==(60,57,.925),"Historical label audit drift")
     for name,content in generate(actual,prov).items(): require((ROOT/"tables"/name).read_text()==content,"Table differs: "+name)
     print("Verified 600-case manifest, 1,080 scored model-cases, 303 authority observations, candidate rules, split and pair sensitivities, historical audit tally and eight tables.")
+    from robustness_score import verify_release
+    verify_release()
     print("28 Direct errors; 25 missed by disagreement filter; 11 dual-REJECT Review executions; six shared. No candidate-conditioned correctness inferred.")
 if __name__=="__main__":main()
