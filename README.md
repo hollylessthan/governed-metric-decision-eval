@@ -27,7 +27,7 @@ The broad exclusion removes 20 authority representatives per model using referen
 - `reports/analysis/`: expected numerical results and provenance.
 - `tables/`: nine generated manuscript tables.
 
-Run `python -B scripts/generate_tables.py --check` to verify the rendered table sources independently.
+Run `python -B scripts/generate_tables.py --check` to verify the eight original table sources independently. Run `python -B reproduce.py` to verify all nine tables, including the robustness table.
 
 ## Repetitions and sensitivity
 
