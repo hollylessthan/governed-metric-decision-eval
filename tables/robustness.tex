@@ -1,0 +1,30 @@
+% Generated from the verified original and repetition scores; checked by the offline finalizer.
+\begin{table}[!htbp]
+\centering
+\caption{Robustness runs. Matches and candidate availability (Avail.) are out of 101 authority cases; non-ALLOW executions (Exec.) out of 64; Review dependency failures (Dep.) across all 120 inputs. D/R denotes Direct/Review. $^{*}$Original Direct outcome reused; only the interpreter and Review are rerun at the higher cap.}
+\label{tab:robustness}
+{\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Run & \shortstack{Matches\\D/R} & \shortstack{Exec.\\D/R} & Avail. & Dep. \\
+\midrule
+Qwen & Orig. & 82/75 & 7/9 & 101 & 0 \\
+ & 1 & 82/75 & 7/9 & 101 & 0 \\
+ & 2 & 82/75 & 7/9 & 101 & 0 \\
+ & 3 & 82/75 & 7/9 & 101 & 0 \\
+\midrule
+OpenAI & Orig. & 98/96 & 3/4 & 101 & 0 \\
+ & 1 & 97/95 & 3/4 & 101 & 0 \\
+ & 2 & 97/95 & 3/4 & 101 & 0 \\
+ & 3 & 96/96 & 3/4 & 101 & 0 \\
+\midrule
+Anthropic & Orig. & 95/87 & 2/6 & 96 & 5 \\
+ & 1 & 96/86 & 2/6 & 98 & 3 \\
+ & 2 & 96/85 & 1/5 & 96 & 5 \\
+ & 3 & 96/83 & 1/6 & 95 & 6 \\
+ & 2,400 tok. & 95$^{*}$/90 & 2$^{*}$/6 & 100 & 1 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -19,3 +19,4 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -B reproduce.py
       - run: python -B scripts/generate_tables.py --check
+      - run: python -B -m unittest discover -s tests -v
